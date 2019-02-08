@@ -20,6 +20,7 @@ As an owner or borrower, I want a book to have a status of one of: available, re
  
 So that I can keep track of my and others’ books.
  
+
 US 01.04.01
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
  

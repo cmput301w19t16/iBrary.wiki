@@ -157,22 +157,22 @@ Story Point Value: 13
 US 10.01.01
 As a user, I want to make forum posts about a book I’ve read, so that I can discuss the book with others who’ve read the book.
 
-Name
+Name:
 Make forum post
 
-Participating Actors
-user
+Participating Actors:
+User
 
-goal
+Goal:
 Create discussion about book
 
-Triggers
+Triggers:
 User clicks “new post” button
 
-pre-condition
+Pre-condition:
 User is on a book’s forum
 
-post-condition
+Post-condition:
 User makes a post
 
 Basic flow
@@ -185,10 +185,10 @@ Alternate flows
 1. User clicks button but has nothing to post
 2. User goes back to forum
 
-Exceptions
+Exceptions:
 Display error message if user is banned from the forum discussion
 
-Qualities
+Qualities:
 Post should be uploaded within 5 seconds of sending post.
 
 Story Point Value: 13
@@ -199,22 +199,22 @@ As a user, I want to view posts on a particular book by others that have read it
 
 Story Point Value: 13
 
-Name
+Name:
 View Forum
 
-Participating Actors
+Participating Actors:
 User
 
-Goal
+Goal:
 Read discussion on a forum about a book
 
-Triggers
+Triggers:
 User clicks “view this book’s forum” button
 
-Pre-condition
+Pre-condition:
 User is on a book page
 
-Post-condition
+Post-condition:
 User is on the forum page
 
 Basic flow
@@ -227,10 +227,10 @@ User clicks on a notification about a       discussion they participated in on t
 1) Book forum opens to the specific post
 2) User views the post
 
-Exceptions
+Exceptions:
 Display error message if user is banned from the forum
 
-Qualities
+Qualities:
 The forum should load in under 5 seconds.
 
 
@@ -240,22 +240,22 @@ As a user, I want to add other users as friends, so that I can follow what they 
 Story Point Value: 8
 
 
-Name
+Name:
 Add friends
 
-Participating Actors
+Participating Actors:
 Sender, recipient
 
-Goal
+Goal:
 Add other users as friends on the app.
 
-Triggers
+Triggers:
 Sender clicks “add friend” button
 
-pre-condition
+Pre-condition:
 Sender is on recipient’s user page and isn’t friends with them
 
-post-condition
+Post-condition:
 Recipient is notified of sender’s desire to be friends.
 
 Basic flow
@@ -282,22 +282,22 @@ As a user, I want to see the reviews my friends have recently wrote on books the
 Story Point Value: 13
 
 
-Name
+Name:
 View Feed
 
-Participating Actors
+Participating Actors:
 User, user’s friends
 
-goal
+Goal:
 See what their friends thought of their books
 
-Triggers
+Triggers:
 User clicks “main feed” button
 
-pre-condition
+Pre-condition:
 User isn’t already on main feed
 
-post-condition
+Post-condition:
 User is on main feed
 
 Basic flow
@@ -309,10 +309,10 @@ Alternate flows
 1. No new ratings are available
 2. Feed loads old ratings
 
-Exceptions
+Exceptions:
 User has no friends. Show them how to use forum to find friends
 
-Qualities
+Qualities:
 Feed should load old posts in under a second, and new posts in under 5 seconds.
 
 
@@ -324,22 +324,22 @@ As a user, I want to easily go to any of my friends’ profiles.
 Story Point Value: 8
 
 
-Name
+Name:
 View Friends
 
-Participating Actors
-user
+Participating Actors:
+User
 
-goal
+Goal:
 View a friend
 
-Triggers
+Triggers:
 User clicks “my friends” button on their profile
 
-pre-condition
+Pre-condition:
 User has friends
 
-post-condition
+Post-condition:
 User is on their friend’s profile page
 
 Basic flow
@@ -366,22 +366,22 @@ As a user, I would like to be able to choose to accept or deny a friend request,
 Story Point Value: 5
 
 
-Name
+Name:
 Respond to request
 
-Participating Actors
+Participating Actors:
 Recipient
 
-goal
+Goal:
 Accept or deny a friend request
 
-Triggers
+Triggers:
 Recipient clicks on a friend request in their notifications
 
-pre-condition
+Pre-condition:
 Recipient has a pending friend request
 
-post-condition
+Post-condition:
 The friend request is accepted or denied
 
 Basic flow
@@ -396,8 +396,8 @@ Alternate flows
 3. Recipient clicks “deny”
 4. The request is cancelled and the recipient and sender are not friends.
 
-Exceptions
+Exceptions:
 Request is cancelled between recipient viewing the request and responding to it. Displays an error message and doesn’t make the two friends.
 
-Qualities
+Qualities:
 Adding friends from their profile should only take button presses and no typing.

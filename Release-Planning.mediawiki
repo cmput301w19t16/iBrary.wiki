@@ -1,0 +1,78 @@
+Major User Stories Done for Project Part 4:
+
+*Must have some server connectivity 
+
+Each “job” is associated with a priority number such that all jobs with a lower priority number need to be done before the jobs with higher numbers can be done.
+
+
+Book class:          priority = 1	          Story points: 4
+
+     US 01.03.01     Story point value: 1
+     US 01.06.01     Story point value: 3
+
+User class:          priority = 1	          Story points: 10
+
+     US 01.04.01     Story point value: 1     
+     US 01.05.01     Story point value: 2
+     US 02.01.01     Story point value: 1
+     US 02.02.01     Story point value: 3
+     US 06.03.01     Story point value: 3
+
+Maintaining personal library:	          priority = 2          Story Points: 6
+
+     US 01.01.01      Story point value: 5
+     US 01.07.01     Story point value: 1
+
+Geolocation:          priority = 2          Story Points: 26
+
+     US 09.01.01     Story point value: 13
+     US 09.02.01     Story point value: 13
+
+Search functionality:          priority = 3          Story Points: 16
+
+     US 02.03.01     Story point value: 3
+     US 03.01.01     Story point value: 8
+     US 03.02.01     Story point value: 5
+
+Borrow requests:          priority = 3          Story Points: 25
+
+     US 04.01.01     Story point value: 3
+     US 04.02.01     Story point value: 2
+     US 04.03.01     Story point value: 5
+     US 04.04.01     Story point value: 2
+     US 05.01.01     Story point value: 2
+     US 05.02.01     Story point value: 1
+     US 05.03.01     Story point value: 5
+     US 05.04.01     Story point value: 5
+
+Scanning functionalities:          priority = 3          Story Points: 45
+
+*note that this section will probably be a lot easier once we implement the scanning functionality once. After we know how to scan something, the rest of the story point values become closer to a 3 or 5*
+
+     US 01.02.01     Story point value: 13
+     US 06.01.01     Story point value: 8
+     US 06.02.01     Story point value: 8
+     US 07.01.01     Story point value: 8
+     US 07.02.01     Story point value: 8
+
+
+User Stories Completed for Project Part 5:
+
+Photo sharing:          priority = 1          Story Points: 19
+
+     US 08.01.01     Story point value: 8
+     US 08.02.01     Story point value: 8
+     US 08.03.01     Story point value: 3
+
+Discussion forum:          priority = 2          Story Points: 42
+
+     US 10.01.01     Story point value: 21
+     US 10.02.01     Story point value: 21
+
+Friend functionality:          priority = 2          Story Points: 34
+
+     US 10.03.01     Story point value: 8
+     US 10.04.01     Story point value: 13
+     US 10.05.01     Story point value: 8
+     US 10.06.01     Story point value: 5
+

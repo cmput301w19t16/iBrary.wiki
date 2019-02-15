@@ -75,7 +75,7 @@ User Stories Completed for Project Part 5:
 Prototype 6: Share photos
 
 Photo sharing:          priority = 1          Story Points: 19
-When this is implemented, the user will be able to upload and download photos using our application.
+When this is implemented, the user will be able to upload and download photos using our application. This will build upon the book objects as they will be now be associated with an image.
 
      US 08.01.01     Story point value: 8
      US 08.02.01     Story point value: 8
@@ -84,7 +84,7 @@ When this is implemented, the user will be able to upload and download photos us
 Prototype 7A: Forums
 
 Discussion forum:          priority = 2          Story Points: 42
-When this is implemented, the user will be able to use a forum for each book. The forum lets users view and make posts including text and photos.
+When this is implemented, the user will be able to use a forum for each book. The forum lets users view and make posts including text and photos. 
 
      US 10.01.01     Story point value: 21
      US 10.02.01     Story point value: 21
@@ -92,7 +92,7 @@ When this is implemented, the user will be able to use a forum for each book. Th
 Prototype 7B: Friends
 
 Friend functionality:          priority = 2          Story Points: 34
-When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends. This builds upon the functionality of users.
+When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends. This builds upon the functionality of users, as now we will have users will be interlinked.
 
      US 10.03.01     Story point value: 8
      US 10.04.01     Story point value: 13

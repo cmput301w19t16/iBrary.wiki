@@ -202,13 +202,13 @@ Qualities
 Post should be uploaded within 5 seconds of sending post.
 
 
-Story Point Value: 13
+Story Point Value: 21
 
 
 US 10.02.01
 As a user, I want to view posts on a particular book by others that have read it, so that I can see what others thought about the book.
 
-Story Point Value: 13
+Story Point Value: 21
 
 Name
 View Forum

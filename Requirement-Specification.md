@@ -1,208 +1,382 @@
 # This is the project specification page
 ## Partial User Stores
 Testimonials
- 
-Books
-US 01.01.01
+ Books
+US 01.01.01 
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
- 
-So that I can update the books I am willing to lend.
- 
- 
+
+Story Point Value: 5
+
 US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN).
- 
-So that I can quickly and easily learn about the book and its unique identifiers without having to do much work manually.
- 
- 
+
+Story Point Value: 13
+
 US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
- 
-So that I can keep track of my and others’ books.
- 
+
+Story Point Value: 1
+
 US 01.04.01
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
- 
-So that I can keep track of my books and browse my library with ease.
- 
- 
- 
- 
+
+Story Point Value: 1
+
 US 01.05.01
 As an owner, I want to view a list of all my books, filtered by status.
- 
-So that I can quickly access my and others’ books according to the action I want to take (request, return, etc.)
- 
+
+Story Point Value: 2
+
 US 01.06.01
 As an owner, I want to view and edit a book description in my books.
 
-So that I can correct errors in the description or add missing information and so that I can view the description more carefully. 
+Story Point Value: 3
+
+
 
 US 01.07.01
 As an owner, I want to delete a book in my books.
 
-So that I can remove books I no longer want to lend out and keep my library up to date.
+Story Point Value: 1
 
- 
 User profile
- 
 US 02.01.01
 As an owner or borrower, I want a profile with a unique username and my contact information.
- 
-So that other users can easily find me.
- 
+
+Story Point Value: 5
+
 US 02.02.01
 As an owner or borrower, I want to edit the contact information in my profile.
- 
-So that I can keep my information up to date. 
- 
+
+Story Point Value: 3
+
 US 02.03.01
 As an owner or borrower, I want to retrieve and show the profile of a presented username.
- 
-So that I easily initiate contact with another user.
- 
+
+Story Point Value: 3
+
 Searching
 US 03.01.01
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
- 
-So I can easily find books that are available that meet my interests.
- 
+
+Story Point Value: 8
+
 US 03.02.01
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
- 
-So I can easily find specific books that are available, and potentially contact the owner.
- 
- 
+
+Story Point Value: 5
+
+
+
 Requesting
 US 04.01.01
 As a borrower, I want to request a book that is not currently accepted or borrowed.
- 
-So that I may borrow books that are available to me.
- 
+
+Story Point Value: 3
+
 US 04.02.01
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
- 
-So that I may easily keep track of the books I have requested and identify the book owner.
- 
- 
- 
- 
+
+Story Point Value: 2
+
 US 04.03.01
 As an owner, I want to be notified of a request.
- 
-So that I can instantly be alerted to new requests without needing to check on my book statuses.
- 
+
+Story Point Value: 5
+
 US 04.04.01
 As an owner, I want to view all the requests on one of my books.
- 
-So that I can see when a book is being requested and who is issuing a book request.
- 
+
+Story Point Value: 2
+
 US 04.05.01
-As a borrower, I would like to be able to cancel a pending request for a book, 
- 
-So that I can change my mind about the requests I have made.
- 
- 
+As a borrower, I would like to be able to cancel a pending request for a book so that I can change my mind about the requests I have made.
+
+Story Point Value: 3
+
 Accepting
 US 05.01.01
 As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
- 
-So that I can select the recipient of the book and keep other requesters from waiting on a book which is no longer available.
- 
+
+Story Point Value: 2
+
 US 05.02.01
 As an owner, I want to decline a request on one of my books.
- 
-So that I may deny borrowers who do not meet my criteria.
- 
- 
- 
+
+Story Point Value: 1
+
 US 05.03.01
 As a borrower, I want to be notified of an accepted request.
- 
-So that I can instantly be alerted to new accepted requests without having to check statuses on requests.
- 
+
+Story Point Value: 5
+
 US 05.04.01
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
- 
-So that I can easily see which books are available for pickup.
- 
- 
+
+Story Point Value: 5
+
 Borrowing
- 
 US 06.01.01
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
- 
-So that I can automatically checkout a book to a borrower as well as update the book status to borrowed.
- 
+
+Story Point Value: 8
+
 US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
- 
-So that I can automatically checkout a book as well as confirming with the owner that I am borrowing the book.
- 
+
+Story Point Value:  8
+
 US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
- 
-So that I can easily see the books in my possession and who they belong to. 
- 
- 
+
+Story Point Value: 3
+
 Returning
 US 07.01.01
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
- 
-So that I can alert the book owner that I want to return their book because I no longer need the book.
- 
+
+Story Point Value: 8
+
 US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
- 
-So that there is proof that the book has returned to me before lending it out again.
- 
+
+Story Point Value: 8
+
 Photographs
- 
 US 08.01.01
 As an owner, I want to optionally attach a photograph to a book of mine.
- 
-So that the condition of the book can be kept track of, as well as how the book looks.
- 
+
+Story Point Value: 8
+
 US 08.02.01
 As an owner, I want to delete any attached photograph for a book of mine.
- 
-So that I can update the condition of the book or no longer show a photo.
- 
- 
+
+Story Point Value: 8
+
 US 08.03.01
 As an owner or borrower, I want to view any attached photograph for a book.
- 
-So I can see the condition of a book and how it looks.
- 
+
+Story Point Value: 3
+
 Location
- 
 US 09.01.01
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
- 
-So the borrower can know where to meet me to make the exchange.
- 
+
+Story Point Value: 13
+
 US 09.02.01
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
- 
-So that I can know where to meet the owner to borrow the book.
- 
-WOW Factor
 
+Story Point Value: 13
+
+
+"Wow Factor"
 US 10.01.01
 As a user, I want to make forum posts about a book I’ve read, so that I can discuss the book with others who’ve read the book.
+
+Name
+Make forum post
+Participating Actors
+user
+goal
+Create discussion about book
+Triggers
+User clicks “new post” button
+pre-condition
+User is on a book’s forum
+post-condition
+User makes a post
+Basic flow
+User clicks the “make post” button
+User enters a post title, text, and multimedia
+User clicks send post
+Post is shared to the forum
+
+Alternate flows
+User clicks button but has nothing to post
+User goes back to forum
+
+Exceptions
+Display error message if user is banned from the forum discussion
+Qualities
+Post should be uploaded within 5 seconds of sending post.
+
+
+Story Point Value: 13
+
 
 US 10.02.01
 As a user, I want to view posts on a particular book by others that have read it, so that I can see what others thought about the book.
 
+Story Point Value: 13
+
+Name
+View Forum
+Participating Actors
+User
+Goal
+Read discussion on a forum about a book
+Triggers
+User clicks “view this book’s forum” button
+Pre-condition
+User is on a book page
+Post-condition
+User is on the forum page
+Basic flow
+User clicks view forum buton
+Book forum opens
+User views and can scroll through the forum
+
+Alternate flows
+      4) User clicks on a notification about a       discussion they participated in on the forum
+      5) Book forum opens to the specific post
+      6) User views the post
+Exceptions
+Display error message if user is banned from the forum
+Qualities
+The user should be able to view the forum for a book in under 2 seconds.
+
+
 US 10.03.01
 As a user, I want to add other users as friends, so that I can follow what they read and discuss.
+
+Story Point Value: 8
+
+
+Name
+Add friends
+Participating Actors
+Sender, recipient
+Goal
+Add other users as friends on the app.
+Triggers
+Sender clicks “add friend” button
+pre-condition
+Sender is on recipient’s user page and isn’t friends with them
+post-condition
+Recipient is notified of sender’s desire to be friends.
+Basic flow
+Sender clicks the “add friend” button
+A friend request is sent to the recipient
+The add friend button becomes “cancel request” button while the request is pending
+
+Alternate flows
+Sender requests friendship from someone they don’t want to befriend
+“Add friend” button becomes “cancel request”
+Sender clicks “cancel request” and the request is cancelled.
+
+Exceptions
+Sender tries to send a request to someone who already sent them a request
+The request is automatically accepted.
+
+Qualities
+A notification of a friend request is sent to another user in under 5 seconds.
+
+
+
 
 US 10.04.01
 As a user, I want to see the reviews my friends have recently wrote on books they’ve read, so that I can see what my friends think of books. 
 
+Story Point Value: 13
+
+
+Name
+View Feed
+Participating Actors
+User, user’s friends
+goal
+See what their friends thought of their books
+Triggers
+User clicks “main feed” button
+pre-condition
+User isn’t already on main feed
+post-condition
+User is on main feed
+Basic flow
+User’s friends post book ratings
+User clicks on main feed button
+User reads the ratings of their friends
+
+Alternate flows
+No new ratings are available
+Feed loads old ratings
+
+Exceptions
+User has no friends. Show them how to use forum to find friends
+Qualities
+Feed should load old posts in under a second, and new posts in under 5 seconds.
+
+
+
+
 US 10.05.01
-As a user, I want to see a list of my friends, so I can view/remove them.
+As a user, I want to easily go to any of my friends’ profiles.
+
+Story Point Value: 8
+
+
+Name
+View Friends
+Participating Actors
+user
+goal
+View a friend
+Triggers
+User clicks “my friends” button on their profile
+pre-condition
+User has friends
+post-condition
+User is on their friend’s profile page
+Basic flow
+User clicks “my friends” button
+Friends list appears
+User selects a friend
+That friend’s profile shows up
+
+Alternate flows
+User has no friends
+User is told how to use forums to make new friends
+User stays on their profile page
+
+Exceptions
+User selects someone who has blocked them, which displays an error message.
+Qualities
+Friends list loads at a speed independent of size.
+
+
 
 US 10.06.01
 As a user, I would like to be able to choose to accept or deny a friend request, so that I can control who is my friend.
 
+Story Point Value: 5
+
+
+Name
+Respond to request
+Participating Actors
+Recipient
+goal
+Accept or deny a friend request
+Triggers
+Recipient clicks on a friend request in their notifications
+pre-condition
+Recipient has a pending friend request
+post-condition
+The friend request is accepted or denied
+Basic flow
+Recipient clicks on a friend request
+The screen pops up with the sender’s information, as well as an “accept” and “deny” button.
+Recipient clicks “accept”
+The recipient and sender are added to each other’s friends list.
+
+Alternate flows
+Recipient clicks on a friend request
+The screen pops up with the sender’s information, as well as an “accept” and “deny” button
+Recipient clicks “deny”
+The request is cancelled and the recipient and sender are not friends.
+
+Exceptions
+Request is cancelled between recipient viewing the request and responding to it. Displays an error message and doesn’t make the two friends.
+Qualities
+Adding friends from their profile should only take button presses and no typing.

@@ -7,3 +7,5 @@ We are Team ReDeDaNiSkAl! We are composed of the following members:
 * Daniela Teodorescu
 * Skye Hyndman
 * Alex Chan
+
+Our goal is to create a simply and intuitive platform for users to borrow and lend books, as well join the online book community!

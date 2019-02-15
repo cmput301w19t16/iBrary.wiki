@@ -1,7 +1,7 @@
 Major User Stories Done for Project Part 4:
 *Must have some server connectivity 
 Each “job” is associated with a priority number such that all jobs with a lower priority number need to be done before the jobs with higher numbers can be done.
-Book class:				priority = 1
+Book class:				priority = 1/n
      US 01.03.01
      US 01.06.01
 

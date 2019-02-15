@@ -8,6 +8,10 @@ Borrower: The user who doesn’t own a book but is borrowing it or wants to borr
 
 Borrow Request: A message from a user to a book owner asking for permission to borrow their book.
 
+Checking out: The owner and then the borrower scan the barcode of a book to confirm the book is borrowed. After checking out, the book status is changed to Available.
+
+Checking in: The borrower and then the owner scan the barcode of a book to confirm a book is returned. After checking in, the book status is changed to Borrowed.
+
 Description: The details of a book including author, ISBN, plot summary, and the image of the book cover.
 
 Forum: The page which allows users to share their thoughts and ideas about a book through posted messages. 
@@ -22,9 +26,13 @@ ISBN: Stands for International Standard Book Number. This number uniquely identi
 
 Owner: The user who owns a book.
 
+Pick-up Details: The planned location and time of a borrowing meet up between an owner and a borrower for a particular book. 
+
+Return Details: The planned location and time of a return meet up between an owner and a borrower for a particular book.
+
 Scanning: Using the phone’s camera to scan a books barcode.
 
-Search: The page which allows users to look for books and users based on names, isbn, and authors.
+Search: The page which allows users to look for books and users based on names, ISBN, and authors.
 
 Sender: The user who sent a request.
 

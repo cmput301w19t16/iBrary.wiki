@@ -24,7 +24,7 @@ When this is implemented we will be able to create user objects. The user will a
 Prototype 2: Add scanner functionality
 
 Scanning functionalities:          priority = 2          Story Points: 45
-Once this is implemented, users will be able to scan books to get their isbn. We can use this in later stages to scan books for borrowing or adding to library.
+Once this is implemented, users will be able to scan books to get their ISBN. We can use this in later stages to scan books for borrowing or adding its ISBN to the library.
 *note that this section will probably be a lot easier once we implement the scanning functionality once. After we know how to scan something, the rest of the story point values become closer to a 3 or 5*
 
      US 01.02.01     Story point value: 13
@@ -36,9 +36,9 @@ Once this is implemented, users will be able to scan books to get their isbn. We
 Prototype 3: Add books to a user’s library
 
 Maintaining personal library:	          priority = 3          Story Points: 6
-When this is done we should be able to associate a list of books to a user, and actually add those books to the list.
+When this is done we should be able to associate a list of books to a user, and actually add those books to the list. We will have create a library class and modify the user and book objects to link with this new class. 
 
-     US 01.01.01      Story point value: 5
+     US 01.01.01     Story point value: 5
      US 01.07.01     Story point value: 1
 
 Prototype 4: Use geolocation and implement search
@@ -50,7 +50,7 @@ This lets us make borrowing and searching proximity based so that you don’t en
      US 09.02.01     Story point value: 13
 
 Search functionality:          priority = 4          Story Points: 16
-When this is implemented, users will be able to search for books and other users so that they can begin sharing books.
+When this is implemented, users will be able to search for books and other users so that they can begin sharing books. We will have to integrate this functionality by adjusting user and book objects.
 
      US 02.03.01     Story point value: 3
      US 03.01.01     Story point value: 8
@@ -59,7 +59,7 @@ When this is implemented, users will be able to search for books and other users
 Prototype 5: Borrow books
 
 Borrow requests:          priority = 4          Story Points: 25
-When this is implemented, a user will be able to request books, accept borrow requests,
+When this is implemented, a user will be able to request books, accept/decline borrow requests, view necessary notification to facilitate this process.
 
      US 04.01.01     Story point value: 3
      US 04.02.01     Story point value: 2
@@ -92,7 +92,7 @@ When this is implemented, the user will be able to use a forum for each book. Th
 Prototype 7B: Friends
 
 Friend functionality:          priority = 2          Story Points: 34
-When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends.
+When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends. 
 
      US 10.03.01     Story point value: 8
      US 10.04.01     Story point value: 13

@@ -39,6 +39,7 @@ As an owner, I want to view and edit a book description in my books.
 So that I can correct errors in the description or add missing information and so that I can view the description more carefully. 
 
 US 01.07.01
+As an owner, I want to delete a book in my books.
 
 So that I can remove books I no longer want to lend out and keep my library up to date.
 

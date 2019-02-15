@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/qY8xGDM.jpg)
 
 
-Go here to view this picture more closely to see the details.
+To view this picture more closely to see the details, follow this link: https://i.imgur.com/qY8xGDM.jpg
 

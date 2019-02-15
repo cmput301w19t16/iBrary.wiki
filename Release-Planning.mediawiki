@@ -92,7 +92,7 @@ When this is implemented, the user will be able to use a forum for each book. Th
 Prototype 7B: Friends
 
 Friend functionality:          priority = 2          Story Points: 34
-When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends. 
+When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends. This builds upon the functionality of users
 
      US 10.03.01     Story point value: 8
      US 10.04.01     Story point value: 13

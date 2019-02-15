@@ -3,14 +3,17 @@ Major User Stories Done for Project Part 4:
 *Must have some server connectivity 
 
 Each “job” is associated with a priority number such that all jobs with a lower priority number need to be done before the jobs with higher numbers can be done.
-
+ 
+Protoype 1: Make users and books
 
 Book class:          priority = 1	          Story points: 4
+When this is implemented we will be able to create book objects which fit the requirements. Helpful for testing our software at different stages, otherwise tests won’t really work. 
 
      US 01.03.01     Story point value: 1
      US 01.06.01     Story point value: 3
 
-User class:          priority = 1	          Story points: 10
+User class:          priority = 2	          Story points: 10
+When this is implemented we will be able to create user objects. The user will allow us to a medium to access books, personal libraries, borrow requests, etc for testing.
 
      US 01.04.01     Story point value: 1     
      US 01.05.01     Story point value: 2
@@ -18,23 +21,45 @@ User class:          priority = 1	          Story points: 10
      US 02.02.01     Story point value: 3
      US 06.03.01     Story point value: 3
 
-Maintaining personal library:	          priority = 2          Story Points: 6
+Prototype 2: Add scanner functionality
+
+Scanning functionalities:          priority = 2          Story Points: 45
+Once this is implemented, users will be able to scan books to get their isbn. We can use this in later stages to scan books for borrowing or adding to library.
+*note that this section will probably be a lot easier once we implement the scanning functionality once. After we know how to scan something, the rest of the story point values become closer to a 3 or 5*
+
+     US 01.02.01     Story point value: 13
+     US 06.01.01     Story point value: 8
+     US 06.02.01     Story point value: 8
+     US 07.01.01     Story point value: 8
+     US 07.02.01     Story point value: 8
+
+Prototype 3: Add books to a user’s library
+
+Maintaining personal library:	          priority = 3          Story Points: 6
+When this is done we should be able to associate a list of books to a user, and actually add those books to the list.
 
      US 01.01.01      Story point value: 5
      US 01.07.01     Story point value: 1
 
-Geolocation:          priority = 2          Story Points: 26
+Prototype 4: Use geolocation and implement search
+
+Geolocation:          priority = 3          Story Points: 26
+This lets us make borrowing and searching proximity based so that you don’t end up getting borrow requests from halfway across the world.
 
      US 09.01.01     Story point value: 13
      US 09.02.01     Story point value: 13
 
-Search functionality:          priority = 3          Story Points: 16
+Search functionality:          priority = 4          Story Points: 16
+When this is implemented, users will be able to search for books and other users so that they can begin sharing books.
 
      US 02.03.01     Story point value: 3
      US 03.01.01     Story point value: 8
      US 03.02.01     Story point value: 5
 
-Borrow requests:          priority = 3          Story Points: 25
+Prototype 5: Borrow books
+
+Borrow requests:          priority = 4          Story Points: 25
+When this is implemented, a user will be able to request books, accept borrow requests,
 
      US 04.01.01     Story point value: 3
      US 04.02.01     Story point value: 2
@@ -45,34 +70,31 @@ Borrow requests:          priority = 3          Story Points: 25
      US 05.03.01     Story point value: 5
      US 05.04.01     Story point value: 5
 
-Scanning functionalities:          priority = 3          Story Points: 45
-
-*note that this section will probably be a lot easier once we implement the scanning functionality once. After we know how to scan something, the rest of the story point values become closer to a 3 or 5*
-
-     US 01.02.01     Story point value: 13
-     US 06.01.01     Story point value: 8
-     US 06.02.01     Story point value: 8
-     US 07.01.01     Story point value: 8
-     US 07.02.01     Story point value: 8
-
 
 User Stories Completed for Project Part 5:
+Prototype 6: Share photos
 
 Photo sharing:          priority = 1          Story Points: 19
+When this is implemented, the user will be able to upload and download photos using our application.
 
      US 08.01.01     Story point value: 8
      US 08.02.01     Story point value: 8
      US 08.03.01     Story point value: 3
 
+Prototype 7A: Forums
+
 Discussion forum:          priority = 2          Story Points: 42
+When this is implemented, the user will be able to use a forum for each book. The forum lets users view and make posts including text and photos.
 
      US 10.01.01     Story point value: 21
      US 10.02.01     Story point value: 21
 
+Prototype 7B: Friends
+
 Friend functionality:          priority = 2          Story Points: 34
+When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends.
 
      US 10.03.01     Story point value: 8
      US 10.04.01     Story point value: 13
      US 10.05.01     Story point value: 8
      US 10.06.01     Story point value: 5
-

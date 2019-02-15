@@ -35,9 +35,13 @@ So that I can quickly access my and others’ books according to the action I wa
  
 US 01.06.01
 As an owner, I want to view and edit a book description in my books.
-US 01.07.01
- 
+
 So that I can correct errors in the description or add missing information and so that I can view the description more carefully. 
+
+US 01.07.01
+
+So that I can remove books I no longer want to lend out and keep my library up to date.
+
  
 User profile
  
@@ -200,5 +204,4 @@ As a user, I want to see a list of my friends, so I can view/remove them.
 
 US 10.06.01
 As a user, I would like to be able to choose to accept or deny a friend request, so that I can control who is my friend.
-
 

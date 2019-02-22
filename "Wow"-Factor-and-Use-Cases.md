@@ -25,23 +25,13 @@
 | Triggers             |       User clicks “new post” button|
 | Pre-condition        |   User is on a book’s forum    |
 | Post-condition       |   User makes a post    |
-| Basic Flow           |    1. User clicks the “make post” button
-2. User enters a post title, text, and multimedia
-3. User clicks send post
-4. Post is shared to the forum |
+| Basic Flow           |    1. User clicks the “make post” button<br>2. User enters a post title, text, and multimedia<br>3. User clicks send post<br>4. Post is shared to the forum |
 | Alternative Flows    |       |
 | Exceptions           |       |
 | Qualities            |       |
 | Story Point Value    |       |
 
-Post-condition:
 
-
-Basic flow
-1. User clicks the “make post” button
-2. User enters a post title, text, and multimedia
-3. User clicks send post
-4. Post is shared to the forum
 
 Alternate flows
 1. User clicks button but has nothing to post

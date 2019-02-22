@@ -185,34 +185,83 @@ Story point value: 8
 **US 03.02.01** 
 Story point value: 5
 
-     
+     Test-cases: getOwner(), getStatus(), getISBN(), getTitle(), getAuthor()
+     Back-end: Each book instance needs to keep track of description, status, and owner.
+     Front-end: when displaying the books in the search activity, we need to show the book's description, as well as its owner and status.
 
-Prototype 5: Borrow books
+## Version 1.0: Borrow books
 
-Borrow requests:          priority = 4          Story Points: 25
+### Borrow requests: 
+Priority = 4 
+Story Points: 25
+
 When this is implemented, a user will be able to request books, accept/decline borrow requests, view necessary notification to facilitate this process.
 
-     US 04.01.01     Story point value: 3
-     US 04.02.01     Story point value: 2
-     US 04.03.01     Story point value: 5
-     US 04.04.01     Story point value: 2
-     US 05.01.01     Story point value: 2
-     US 05.02.01     Story point value: 1
-     US 05.03.01     Story point value: 5
-     US 05.04.01     Story point value: 5
+**US 04.01.01** 
+Story point value: 3
+  
+     
+
+**04.02.01** 
+Story point value: 2
 
 
-User Stories Completed for Project Part 5:
-Prototype 6: Share photos
 
-Photo sharing:          priority = 1          Story Points: 19
+**US 04.03.01** 
+Story point value: 5
+
+     
+
+**US 04.04.01** 
+Story point value: 2
+
+     
+
+**US 05.01.01** 
+Story point value: 2
+
+     
+
+**US 05.02.01** 
+Story point value: 1
+
+     
+
+**US 05.03.01** 
+Story point value: 5
+
+
+
+**US 05.04.01** 
+Story point value: 5
+
+     
+
+# User Stories Completed for Project Part 5:
+
+##Version 1.1: Share photos
+
+# Photo sharing: 
+Priority = 1 
+Story Points: 19
+
+**Description** 
 When this is implemented, the user will be able to upload and download photos using our application. This will build upon the book objects as they will be now be associated with an image.
 
-     US 08.01.01     Story point value: 8
-     US 08.02.01     Story point value: 8
-     US 08.03.01     Story point value: 3
+**US 08.01.01** 
+Story point value: 8
 
-Prototype 7A: Forums
+     
+
+**US 08.02.01** 
+Story point value: 8
+
+     
+
+**US 08.03.01** 
+Story point value: 3
+
+## Version 1.2: Forums
 
 Discussion forum:          priority = 2          Story Points: 42
 When this is implemented, the user will be able to use a forum for each book. The forum lets users view and make posts including text and photos. 
@@ -220,12 +269,31 @@ When this is implemented, the user will be able to use a forum for each book. Th
      US 10.01.01     Story point value: 21
      US 10.02.01     Story point value: 21
 
-Prototype 7B: Friends
+## Version 1.3: Friends
 
-Friend functionality:          priority = 2          Story Points: 34
+# Friend functionality: 
+Priority = 2 
+Story Points: 34
+
+**Description** 
 When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends. This builds upon the functionality of users, as now we will have users will be interlinked.
 
-     US 10.03.01     Story point value: 8
-     US 10.04.01     Story point value: 13
-     US 10.05.01     Story point value: 8
-     US 10.06.01     Story point value: 5
+**US 10.03.01** 
+Story point value: 8
+
+     
+
+**US 10.04.01** 
+Story point value: 13
+
+     
+
+**US 10.05.01** 
+Story point value: 8
+
+     
+
+**US 10.06.01** 
+Story point value: 5
+
+     

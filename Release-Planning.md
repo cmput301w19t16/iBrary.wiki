@@ -1,3 +1,24 @@
+# Index:
+
+<a href="http://www.yahoo.com">here</a>
+<a href=""></a>
+     <a href=""></a>
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+
+
+
 # Major User Stories Done for Project Part 4:
 
 *Must have some server connectivity 
@@ -72,7 +93,7 @@ Story point value: 3
 
 ## Version 0.2: Add scanner functionality
 
-**Scanning functionalities:**          
+### Scanning functionalities:          
 priority = 2          
 Story Points: 45
 

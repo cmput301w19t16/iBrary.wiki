@@ -251,15 +251,22 @@ When this is implemented, the user will be able to upload and download photos us
 **US 08.01.01** 
 Story point value: 8
 
-     
+     Test cases: addImage()
+     Back-end: only the owner of the book is allowed to add the image of the book
+     Front-end: a button on the book's cover photo should take the user to their camera and the picture they take will become the new cover photo
 
 **US 08.02.01** 
 Story point value: 8
 
-     
+     Test cases: deleteImage()
+     Back-end: only the owner of the book is allowed to delete the image of the book
+     Front-end: a button on the book's cover photo should remove the existing image and replace it with a default image
 
 **US 08.03.01** 
 Story point value: 3
+
+     Test cases: viewImage()
+     Back-end: 
 
 ## Version 1.2: Forums
 

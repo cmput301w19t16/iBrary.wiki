@@ -12,7 +12,9 @@ Checking out: The owner and then the borrower scan the barcode of a book to conf
 
 Checking in: The borrower and then the owner scan the barcode of a book to confirm a book is returned. After checking in, the book status is changed to Borrowed.
 
-Description: The details of a book including author, ISBN, plot summary, and the image of the book cover.
+Condition: What condition the book is in.
+
+Description: The details of a book including author, ISBN, and title.
 
 Forum: The page which allows users to share their thoughts and ideas about a book through posted messages. 
 
@@ -22,13 +24,23 @@ Friends List: The list of users which a user is friends with.
 
 Friend Request: A message from one user to another asking to add them to their friends list.
 
+InstanceId: the unique identifier for a book instance, which helps keep track of multiple copies of the same book.
+
 ISBN: Stands for International Standard Book Number. This number uniquely identifies a commercial book (https://en.wikipedia.org/wiki/International_Standard_Book_Number). 
 
 Owner: The user who owns a book.
 
 Pick-up Details: The planned location and time of a borrowing meet up between an owner and a borrower for a particular book. 
 
+Possessor: The person who currently has a book. If the book isn't being lent, it should be owner. If it is lent, it should be whoever is borrowing it.
+
+Rating: the rating out of 5 stars averaged over all user ratings of a book.
+
+Ratings: A list containing each user who rated a certain book, paired with what rating they gave.
+
 Return Details: The planned location and time of a return meet up between an owner and a borrower for a particular book.
+
+Requested: A status of a book, in which the book is still in the hands of the owner, but another user has notified the owner they would like to borrow it. 
 
 Scanning: Using the phone’s camera to scan a books barcode.
 
@@ -37,7 +49,5 @@ Search: The page which allows users to look for books and users based on names, 
 Sender: The user who sent a request.
 
 Status: A book can have one out of four possible statuses at a given time: available, requested, accepted, borrowed. 
-
-Requested: A status of a book, in which the book is still in the hands of the owner, but another user has notified the owner they would like to borrow it. 
 
 User: A person who utilizes a computer or network service, (https://en.wikipedia.org/wiki/User_(computing)) in this context, who utilizes our app. 

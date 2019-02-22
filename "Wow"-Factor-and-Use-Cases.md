@@ -26,27 +26,12 @@
 | Pre-condition        |   User is on a book’s forum    |
 | Post-condition       |   User makes a post    |
 | Basic Flow           |    1. User clicks the “make post” button<br>2. User enters a post title, text, and multimedia<br>3. User clicks send post<br>4. Post is shared to the forum |
-| Alternative Flows    |       |
-| Exceptions           |       |
-| Qualities            |       |
-| Story Point Value    |       |
+| Alternative Flows    |    1. User clicks button but has nothing to post<br>2. User goes back to forum   |
+| Exceptions           |    Display error message if user is banned from the forum discussion   |
+| Qualities            |    Post should be uploaded within 5 seconds of sending post.   |
+| Story Point Value    |   13    |
 
-
-
-Alternate flows
-1. User clicks button but has nothing to post
-2. User goes back to forum
-
-Exceptions:
-Display error message if user is banned from the forum discussion
-
-Qualities:
-Post should be uploaded within 5 seconds of sending post.
-
-Story Point Value: 13
-
-
-US 10.02.01
+### US 10.02.01
 As a user, I want to view posts on a particular book by others that have read it, so that I can see what others thought about the book.
 
 Story Point Value: 13

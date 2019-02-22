@@ -1,6 +1,12 @@
-"Wow Factor"
+# "Wow Factor"
 
-US 10.01.01
+
+
+### US 10.01.01
+
+| Use Case Description | Name | Participating Actors | Goal | 
+
+
 As a user, I want to make forum posts about a book I’ve read, so that I can discuss the book with others who’ve read the book.
 
 Name:

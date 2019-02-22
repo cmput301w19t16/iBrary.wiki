@@ -243,12 +243,16 @@ Story point value: 1
 **US 05.03.01** 
 Story point value: 5
 
-     Test-cases: 
+     Test-cases: Notification(), getNotifications()
+     Back-end: When a borrow request is accepted, an associated notification should be sent to the borrower.
+     Front-end: Notifications for accepted book requests should appear in the borrower's view notifications activity.
 
 **US 05.04.01** 
 Story point value: 5
 
-     
+     Test-cases: getTitle(), getISBN(), getAuthor(), getOwner(), getBorrowedBooks(), getBooksByStatus()
+     Back-end: A user object should keep track of all books they are borrowing or which have been accepted. They can toggle which ones they see in this list by pushing a button.
+     Front-end: On a user's profile, the owner of the profile can press a button which takes them to the view borrowed books activity. This activity has a list of books which are accepted and borrowed by the user. They can filter out accepted or borrowed with a button.
 
 # User Stories Completed for Project Part 5:
 

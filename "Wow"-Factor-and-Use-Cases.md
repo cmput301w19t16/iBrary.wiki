@@ -1,28 +1,34 @@
 # "Wow Factor"
 
 
+| Aspect               | Value |
+|----------------------|-------|
+| Use Case Description |       |
+| Name                 |       |
+| Participating Actors |       |
+| Goal                 |       |
+| Triggers             |       |
+| Pre-condition        |       |
+| Basic Flow           |       |
+| Alternative Flows    |       |
+| Exceptions           |       |
+| Qualities            |       |
+| Story Point Value    |       |
 
 ### US 10.01.01
-
-| Use Case Description | Name | Participating Actors | Goal | 
-
-
-As a user, I want to make forum posts about a book I’ve read, so that I can discuss the book with others who’ve read the book.
-
-Name:
-Make forum post
-
-Participating Actors:
-User
-
-Goal:
-Create discussion about book
-
-Triggers:
-User clicks “new post” button
-
-Pre-condition:
-User is on a book’s forum
+| Aspect               | Value |
+|----------------------|-------|
+| Use Case Description |    As a user, I want to make forum posts about a book I’ve read, so that I can discuss the book with others who’ve read the book.   |
+| Name                 |   Make forum post    |
+| Participating Actors |    User   |
+| Goal                 |      Create discussion about book |
+| Triggers             |       User clicks “new post” button|
+| Pre-condition        |   User is on a book’s forum    |
+| Basic Flow           |     User makes a post  |
+| Alternative Flows    |       |
+| Exceptions           |       |
+| Qualities            |       |
+| Story Point Value    |       |
 
 Post-condition:
 User makes a post

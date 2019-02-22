@@ -2,6 +2,8 @@ Available: A status of a book, in which the book is currently in the owner’s h
 
 Accepted: A status of a book, in which the book was previously in the requested state and now the owner of the book has accepted the request to lend the book.
 
+BookInstance: The instance of a book which belongs to someone. Keeps track of information about a specific instance of a book.
+
 Borrowed: A status of a book, in which the book is in the hands of the borrower, but is still owned by another user.
 
 Borrower: The user who doesn’t own a book but is borrowing it or wants to borrow it.
@@ -27,6 +29,8 @@ Friend Request: A message from one user to another asking to add them to their f
 InstanceId: the unique identifier for a book instance, which helps keep track of multiple copies of the same book.
 
 ISBN: Stands for International Standard Book Number. This number uniquely identifies a commercial book (https://en.wikipedia.org/wiki/International_Standard_Book_Number). 
+
+MasterBook: A template of information for a book. Keeps track of ISBN, author, and title, so that when a book is being added to a user's library, the app can autofill this information.
 
 Owner: The user who owns a book.
 

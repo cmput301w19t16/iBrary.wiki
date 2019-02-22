@@ -24,14 +24,18 @@
 | Goal                 |      Create discussion about book |
 | Triggers             |       User clicks “new post” button|
 | Pre-condition        |   User is on a book’s forum    |
-| Basic Flow           |     User makes a post  |
+| Post-condition       |   User makes a post    |
+| Basic Flow           |    1. User clicks the “make post” button
+2. User enters a post title, text, and multimedia
+3. User clicks send post
+4. Post is shared to the forum |
 | Alternative Flows    |       |
 | Exceptions           |       |
 | Qualities            |       |
 | Story Point Value    |       |
 
 Post-condition:
-User makes a post
+
 
 Basic flow
 1. User clicks the “make post” button

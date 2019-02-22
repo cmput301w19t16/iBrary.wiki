@@ -9,6 +9,7 @@
 | Goal                 |       |
 | Triggers             |       |
 | Pre-condition        |       |
+| Post-condition       |       |
 | Basic Flow           |       |
 | Alternative Flows    |       |
 | Exceptions           |       |
@@ -32,46 +33,24 @@
 | Story Point Value    |   13    |
 
 ### US 10.02.01
-As a user, I want to view posts on a particular book by others that have read it, so that I can see what others thought about the book.
 
-Story Point Value: 13
-
-Name:
-View Forum
-
-Participating Actors:
-User
-
-Goal:
-Read discussion on a forum about a book
-
-Triggers:
-User clicks “view this book’s forum” button
-
-Pre-condition:
-User is on a book page
-
-Post-condition:
-User is on the forum page
-
-Basic flow
-1. User clicks view forum button
-2. Book forum opens
-3. User views and can scroll through the forum
-
-Alternate flows
-User clicks on a notification about a       discussion they participated in on the forum
-1) Book forum opens to the specific post
-2) User views the post
-
-Exceptions:
-Display error message if user is banned from the forum
-
-Qualities:
-The forum should load in under 5 seconds.
+| Aspect               | Value |
+|----------------------|-------|
+| Use Case Description |    As a user, I want to view posts on a particular book by others that have read it, so that I can see what others thought about the book.   |
+| Name                 |  View Forum     |
+| Participating Actors | User|
+| Goal                 |    Read discussion on a forum about a book   |
+| Triggers             |    User clicks “view this book’s forum” button|
+| Pre-condition        |User is on a book page|
+| Post-condition       |User is on the forum page|
+| Basic Flow           | 1. User clicks view forum button<br>2. Book forum opens<br>3. User views and can scroll through the forum|
+| Alternative Flows    | 1.User clicks on a notification about a discussion they participated in on the forum<br>2. Book forum opens to the specific post<br>3. User views the post|
+| Exceptions           | Doesn't Load, not on Wifi/ Cellualar|
+| Qualities            |   The forum should load in under 5 seconds.    |
+| Story Point Value    |   13    |
 
 
-US 10.03.01
+### US 10.03.01
 As a user, I want to add other users as friends, so that I can follow what they read and discuss.
 
 Story Point Value: 8
@@ -113,7 +92,7 @@ Qualities
 A notification of a friend request is sent to the recipient in under 5 seconds.
 
 
-US 10.04.01
+### US 10.04.01
 As a user, I want to see the reviews my friends have recently wrote on books they’ve read, so that I can see what my friends think of books. 
 
 Story Point Value: 13
@@ -155,7 +134,7 @@ Feed should load old posts in under a second, and new posts in under 5 seconds.
 
 
 
-US 10.05.01
+### US 10.05.01
 As a user, I want to easily go to any of my friends’ profiles.
 
 Story Point Value: 8
@@ -197,7 +176,7 @@ Qualities
 Friends list loads at a speed independent of size.
 
 
-US 10.06.01
+### US 10.06.01
 As a user, I would like to be able to choose to accept or deny a friend request, so that I can control who is my friend.
 
 Story Point Value: 5

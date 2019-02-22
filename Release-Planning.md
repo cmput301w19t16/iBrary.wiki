@@ -83,37 +83,109 @@ Once this is implemented, users will be able to scan books to get their ISBN. We
 **US 01.02.01**     
 Story point value: 13
 
-     Test Cases: openCamera(), getInfoFromScan(), getBookByISBN(), getBookInstanceByUsers()
-     Back-end: Need scanning library to interpret camera input, need to be able to find a book based on ISBN, need to be able to get a specific instance of a book belonging to a user based on who borrowed it.
-     Front-end
+     Test Cases: getInfoFromScan(), getBookByISBN(), getBookInstanceByUser()
+     Back-end: Need to implement a scanning library to interpret camera input, need to be able to find a book based on ISBN, need to be able to get a specific instance of a book belonging to a user based on who borrowed it.
+     Front-end: Need a button to get to the scan activity on the add book activity.
 
-     US 06.01.01     Story point value: 8
-     US 06.02.01     Story point value: 8
-     US 07.01.01     Story point value: 8
-     US 07.02.01     Story point value: 8
+**US 06.01.01**     
+Story point value: 8
 
-Prototype 3: Add books to a user’s library
+     Test cases: setStatus(), getBookByISBN(), getBookInstanceByUser(), getInfoFromScan()
+     Back-end: Need to be able to get a specific book instance based on user and isbn. Need to be able to change the status of a book to borrowed.
+     Front-end: Book lend activity needs to have a button which takes the lender to the scan book activity.
 
-Maintaining personal library:	          priority = 3          Story Points: 6
-When this is done we should be able to associate a list of books to a user, and actually add those books to the list. We will have create a library class and modify the user and book objects to link with this new class. 
+**US 06.02.01**     
+Story point value: 8
 
-     US 01.01.01     Story point value: 5
-     US 01.07.01     Story point value: 1
+     Test-cases: getBookByISBN(), setPossessor(), setBookExchangeStatus()
+     Back-end: Need to be able to get a specific book instance based on user and isbn.
+     Front-end: Book lend activity needs to have a button which takes the borrower to the scan book activity.
 
-Prototype 4: Use geolocation and implement search
+**US 07.01.01**     
+Story point value: 8
 
-Geolocation:          priority = 3          Story Points: 26
+     Test-cases: getBookByISBN(), setStatus()
+     Back-end: need to update the book's status automatically when it is returned.
+     Front-end: need a button on the book lend activity which takes the borrower to the scan book activity.
+
+**US 07.02.01**     
+Story point value: 8
+
+     Test-cases: getBookByISBN(), setPossessor(), setBookExchangeStatus()
+     Back-end: book status and bookexchange status should automatically update when a book is returned.
+     Front-end: need a button on bookexchange activity which takes lender to scan book activity.
+
+
+## Version 0.3: Add books to a user’s library
+
+### Maintaining personal library:	          
+priority = 3          
+Story Points: 6
+
+**Description** 
+When this is done we should be able to associate a list of books to a user, and actually add those books to the list.
+
+**US 01.01.01**
+Story point value: 5
+
+     Test-Cases: addBook(), setTitle(), setISBN(), setAuthor()
+     Back-end: each book instance should keep track of its description, and we should keep track of books associated to a user in a list.
+     Front-end: add a button to a user's own page which takes them to the addBook activity.
+
+**US 01.07.01**     
+Story point value: 1
+
+     Test-cases: removeBook()
+     Back-end: a user should be able to remove a book from their books.
+     Front-end: a button on a book's instance information activity which removes the book from the user's library.
+
+## Version 0.4: Use geolocation and implement search
+
+### Geolocation:
+priority = 3
+Story Points: 26
+
+**Description**
 This lets us make borrowing and searching proximity based so that you don’t end up getting borrow requests from halfway across the world.
 
-     US 09.01.01     Story point value: 13
-     US 09.02.01     Story point value: 13
+**US 09.01.01** 
+Story point value: 13
 
-Search functionality:          priority = 4          Story Points: 16
+     Test-cases: setLocation(), getLocation()
+     Back-end: need to implement google maps libraries, and keep track of locations in the book exchange object.
+     Front-end: need a button on the book exchange activity which takes the book owner to a google maps activity so that they can choose a location to meet.
+
+**US 09.02.01** 
+Story point value: 13
+
+     Test-cases: findLocation()
+     Back-end: need to implement google maps libraries so that we can punch in a location and have google maps drop a pin on that location.
+     Front-end: the borrower should see a google maps widget with the exchange location pinned in the book exchange activity.
+
+### Search functionality: 
+Priority = 4 
+Story Points: 16
+
+**Description** 
 When this is implemented, users will be able to search for books and other users so that they can begin sharing books. We will have to integrate this functionality by adjusting user and book objects.
 
-     US 02.03.01     Story point value: 3
-     US 03.01.01     Story point value: 8
-     US 03.02.01     Story point value: 5
+**US 02.03.01** 
+Story point value: 3
+
+     Test-cases: findUserById(), getUserName(), getUserContactInformation()
+     Back-end: need to be able to search for a username and find that user, and then go to their profile page.
+     Front-end: search bar should take user input and return a matched user in a recyclerview. The searcher should be able to tap on the user to go to the displayUser activity.
+
+**US 03.01.01** 
+Story point value: 8
+
+     Test-cases: getBooksByStatus(), getMasterBookByDescription(), getBookByISBN()
+     Back-end: search should find masterbooks by
+
+**US 03.02.01** 
+Story point value: 5
+
+     
 
 Prototype 5: Borrow books
 

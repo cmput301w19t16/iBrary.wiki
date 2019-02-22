@@ -239,7 +239,7 @@ Story point value: 5
 
 # User Stories Completed for Project Part 5:
 
-##Version 1.1: Share photos
+## Version 1.1: Share photos
 
 # Photo sharing: 
 Priority = 1 
@@ -266,8 +266,16 @@ Story point value: 3
 Discussion forum:          priority = 2          Story Points: 42
 When this is implemented, the user will be able to use a forum for each book. The forum lets users view and make posts including text and photos. 
 
-     US 10.01.01     Story point value: 21
-     US 10.02.01     Story point value: 21
+**US 10.01.01** 
+Story point value: 21
+
+     
+
+**US 10.02.01** 
+Story point value: 21
+
+     
+
 
 ## Version 1.3: Friends
 

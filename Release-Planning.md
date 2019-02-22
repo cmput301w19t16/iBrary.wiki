@@ -195,42 +195,55 @@ Story point value: 5
 Priority = 4 
 Story Points: 25
 
+**Description**
 When this is implemented, a user will be able to request books, accept/decline borrow requests, view necessary notification to facilitate this process.
 
 **US 04.01.01** 
 Story point value: 3
-  
-     
+
+     Test-cases: BorrowRequest()
+     Back-end: User should be able to make a borrowrequest for an available book.
+     Front-end: The book instance activity needs a button which will create a borrowrequest.
 
 **04.02.01** 
 Story point value: 2
 
-
+     Test-cases: getRequestedBooks(), getTitle(), getAuthor(), getISBN(), getOwner().
+     Back-end: BorrowRequests should keep track of the book and the book owner, so that it can retreive information from it.
+     Front-end: View my library activity will display all books that don't belong to a user but the user has either borrowed or requested. The user can choose to only see their requests or borrowed books on this menu.
 
 **US 04.03.01** 
 Story point value: 5
 
-     
+     Test-cases: getNotifications()
+     Back-end: A user's profile should keep track of all of their notifications, and when a request is made, a notification associated with that request should be sent to that user.
+     Front-end: The user profile should have a button taking them to the view notifications activity, where a recyclerview displays all of the notifications of that user.
 
 **US 04.04.01** 
 Story point value: 2
 
-     
+     Test-cases: getRequests()
+     Back-end: Each book instance should keep track of all requests to borrow it.
+     Front-end: On the view book page, the owner of the book should see a recyclerview displaying a list of requests for the book.
 
 **US 05.01.01** 
 Story point value: 2
 
-     
+     Test-cases: Accept(), Deny(), getRequests(), BookExchange()
+     Back-end: When a borrow request is accepted, all of the other requests should be denied, and the requesters notified.
+     Front-end: The view borrow request activity should have an accept request button.
 
 **US 05.02.01** 
 Story point value: 1
 
-     
+     Test-cases: Deny(), getRequests()
+     Back-end: When a book request is denied, the requester should be notified.
+     Front-end: The view borrow request activity should have a deny request button.
 
 **US 05.03.01** 
 Story point value: 5
 
-
+     Test-cases: 
 
 **US 05.04.01** 
 Story point value: 5
@@ -251,22 +264,15 @@ When this is implemented, the user will be able to upload and download photos us
 **US 08.01.01** 
 Story point value: 8
 
-     Test cases: addImage()
-     Back-end: only the owner of the book is allowed to add the image of the book
-     Front-end: a button on the book's cover photo should take the user to their camera and the picture they take will become the new cover photo
+     
 
 **US 08.02.01** 
 Story point value: 8
 
-     Test cases: deleteImage()
-     Back-end: only the owner of the book is allowed to delete the image of the book
-     Front-end: a button on the book's cover photo should remove the existing image and replace it with a default image
+     
 
 **US 08.03.01** 
 Story point value: 3
-
-     Test cases: viewImage()
-     Back-end: 
 
 ## Version 1.2: Forums
 

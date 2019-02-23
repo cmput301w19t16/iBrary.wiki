@@ -22,8 +22,9 @@
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-12-forums">Version 1.2: forums</a>
 
 <a href=""></a>
-     <a href=""></a>
-     <a href=""></a>
+     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-20-friends">Version 2.0: Friends</a>
+
+<a href=""></a>
      <a href=""></a>
      
 

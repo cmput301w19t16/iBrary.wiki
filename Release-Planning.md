@@ -294,15 +294,26 @@ When this is implemented, the user will be able to upload and download photos us
 **US 08.01.01** 
 Story point value: 8
 
-     
+     Test cases: addImage()
+     Back-end: only the owner of the book is allowed to add an image 
+     Front-end: need a button on the book’s cover photo (if there is no image) that should take the user to their camera and the picture they take becomes the new image
+
 
 **US 08.02.01** 
 Story point value: 8
 
-     
+     Test cases: deleteImage()
+     Back-end: only the owner of the book is allowed to delete the image    
+     Front-end: need a button on the book’s cover photo (if it has an image) that should remove the existing image and replace it with a default image
+
 
 **US 08.03.01** 
 Story point value: 3
+
+     Test cases: viewImage()
+     Back-end: if there exists an image, any user will be able to click and view, but if there is no image, this will be disabled
+     Front-end: if there exists an image and a user clicks on the image, a full screen popup will appear and if the user clicks again, it will disappear. If there is no image, this will not be possible
+
 
 ## Version 1.2: Forums
 
@@ -312,12 +323,17 @@ When this is implemented, the user will be able to use a forum for each book. Th
 **US 10.01.01** 
 Story point value: 21
 
-     
+     Test cases: addPost()
+     Back-end: the post should be linked to the forum 
+     Front-end: need a button which takes user to an add post activity where they can type out their post
+
 
 **US 10.02.01** 
 Story point value: 21
 
-     
+     Test cases: viewForum()
+     Back-end: the posts should be listed in chronological order, and should not create a large amount of lag when scrolling through multiple posts
+     Front-end: the user should be able to scroll through the forum posts and view what others have said
 
 
 ## Version 1.3: Friends
@@ -332,19 +348,30 @@ When this is implemented, users will be able to add and remove friends, view a l
 **US 10.03.01** 
 Story point value: 8
 
-     
+     Test cases: addFriend(), getFriendType(), setFriendType()
+     Back-end: the recipient of the friend request should get a notification that the user has sent a friend request
+     Front-end: the add friend button should be replaced with cancel request button 
+
 
 **US 10.04.01** 
 Story point value: 13
 
-     
+     Test cases: getRating()
+     Back-end: the user’s profile should keep track of all ratings their friends add
+     Front-end: on the user’s main feed, it is possible to view the ratings their friends give
+
 
 **US 10.05.01** 
 Story point value: 8
 
-     
+     Test cases: getFriend(), getUserName(), getEmail(), getPhoneNumber(), getLocation(), getFavBook()
+     Back-end: searches through friends arraylist and displays information
+     Front-end: clicking on a friend’s profile takes the user to an activity that displays their friend’s information 
+
 
 **US 10.06.01** 
 Story point value: 5
 
-     
+     Test cases: getSenderUserName(), getRequestType()
+     Back-end: accepting a friend request will add the sender to the user’s friends arraylist
+     Front-end: a notification will appear and allows the user to click accept or deny

@@ -1,21 +1,22 @@
 # Index:
 
 <a href=""></a>
-     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-01-make-users-and-books">Version 0.1: Make Users and books
+<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-01-make-users-and-books">     Version 0.1: Make Users and books</a>
 
-</a>
-     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-02-add-scanner-functionality">Version 0.2: Add scanner functionality
+<a href=""></a>
+<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-02-add-scanner-functionality">Version 0.2: Add scanner functionality</a>
 
-</a>
-     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-03-add-books-to-a-users-library">Version 0.3: add books to a user's library
+<a href=""></a>
+<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-03-add-books-to-a-users-library">Version 0.3: add books to a user's library</a>
 
-</a>
-     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-04-use-geolocation-and-implement-search">Version 0.4: user geolocation and implement search
+<a href=""></a>
+<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-04-use-geolocation-and-implement-search">Version 0.4: user geolocation and implement search</a>
 
-</a>
+<a href=""></a>
      <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-10-borrow-books">Version 1.0: borrow books
 
 </a>
+<a href=""></a>
      <a href=""></a>
      <a href=""></a>
      <a href=""></a>

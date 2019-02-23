@@ -13,12 +13,15 @@
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-04-use-geolocation-and-implement-search">Version 0.4: user geolocation and implement search</a>
 
 <a href=""></a>
-     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-10-borrow-books">Version 1.0: borrow books
+     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-10-borrow-books">Version 1.0: borrow books</a>
 
-</a>
 <a href=""></a>
-     <a href=""></a>
-     <a href=""></a>
+     <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning/_edit#version-11-share-photos">Version 1.1: share photos</a>
+
+<a href=""></a>
+<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-12-forums">Version 1.2: forums</a>
+
+<a href=""></a>
      <a href=""></a>
      <a href=""></a>
      <a href=""></a>
@@ -284,7 +287,7 @@ Story point value: 5
 
 ## Version 1.1: Share photos
 
-# Photo sharing: 
+### Photo sharing: 
 Priority = 1 
 Story Points: 19
 
@@ -336,9 +339,9 @@ Story point value: 21
      Front-end: the user should be able to scroll through the forum posts and view what others have said
 
 
-## Version 1.3: Friends
+## Version 2.0: Friends
 
-# Friend functionality: 
+### Friend functionality: 
 Priority = 2 
 Story Points: 34
 

@@ -49,7 +49,7 @@
 ### Interactions:
 - Collaborate with LIBRARY on adding, reviewing and retrieving book data 
 - Collaborate with USER class during Login/Sign-up operations.
--Collaborate with BOOK and USER implementing geo location data.
+- Collaborate with BOOK and USER implementing geo location data.
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
@@ -59,14 +59,14 @@
 - Create an activity to view notifications (See [Notification Activity](https://github.com/cmput301w19t16/iBrary/milestone/7))
 
 ### Deadlines:
-- Sign up/ Login - Sunday, March 3rd
-- Profile Page -Sunday March 3rd
+- Sign up/ Login Sunday, March 3rd
+- Profile Page Sunday March 3rd
 - View Notifications Sunday March 10th
 
 ### Interactions:
 - Work with LIBRARY on requesting/accepting owned books
 - Work with DATABASE on signing up users and saving user information. 
--
+
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
 - create book list view (See [Add and Remove Books](https://github.com/cmput301w19t16/iBrary/milestone/5))

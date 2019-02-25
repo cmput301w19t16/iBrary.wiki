@@ -27,6 +27,16 @@
 <a href=""></a>
      <a href=""></a>
      
+#Division of Labor: Pair Programming
+*Note: as tasks and milestones are accomplished, these subdivisions may evolve.
+##Subdivision DATABASE: Delaney/Skye
+Responsibilities:
+
+##Subdivision USER: Revan/Alex
+Responsibilities: 
+
+##Subdivision LIBRARY: Daniela/Nick
+Responsibilities: 
 
 # Major User Stories Done for Project Part 4:
 

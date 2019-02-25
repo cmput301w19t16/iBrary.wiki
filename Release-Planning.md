@@ -36,39 +36,45 @@
 *Note: as tasks and milestones are accomplished, these subdivisions may evolve.
 ## Subdivision DATABASE: Delaney/Skye
 ### Responsibilities:
-- Create a Searchable database of books by ISBN, including a minimum of Author and Title. (See Milestone)
+- Create a Searchable database of books by ISBN, including a minimum of Author and Title. (See [Searching for Books](https://github.com/cmput301w19t16/iBrary/milestone/1))
 - Create a Searchable Database of Users containing usernames and list of book instances owned by those users. (See [Sign Up/ Login](https://github.com/cmput301w19t16/iBrary/milestone/4))
 - Create a Search Interface to be implemented by multiple classes within the app.  (See [Searching for Books](https://github.com/cmput301w19t16/iBrary/milestone/1))
 ### Deadlines:
 - Book Database: Friday March 1st
 - User Database: Sunday March 3rd
 - Search Interface: Wednesday March 6th
+
 ### Interactions:
 - Collaborate with LIBRARY on adding, reviewing and retrieving book data 
 - Collaborate with USER class during Login/Sign-up operations.
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
--
--
--
+-Create an activity to allow new users to sign up
+-Create an activity to allow users to login
+-Create a user profile page
+-Create an activity to view notifications
+
 ### Deadlines:
--
--
--
+-Sign up/ Login - Sunday, March 3rd
+-Profile Page -Sunday March 3rd
+-View Notifications Sunday March 10th
+
 ### Interactions:
--
--
+-Work with LIBRARY on requesting/accepting owned books
+-Work with DATABASE on 
 -
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
--
--
--
+-create book list view 
+-create book profile page
+-Create activity to add, remove, and edit books
+-implement scanner function to get book data. 
+
 ### Deadlines:
--
--
--
+-Book profile page -Friday March 1
+-Edit book Profile-Sunday March 3rd
+-Scanner Functionality-Sunday March 10th
 ### Interactions:
 -
 -
@@ -333,13 +339,11 @@ Story point value: 5
 *Note: as tasks and milestones are accomplished, these subdivisions may evolve.
 ## Subdivision DATABASE: Delaney/Skye
 ### Responsibilities:
-- 
--  
-- 
+- Photos/ Geolocation
+- User Search
+
 ### Deadlines:
-- 
-- 
-- 
+-
 ### Interactions:
 - 
 - 
@@ -347,20 +351,18 @@ Story point value: 5
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
--
--
--
+- Home Feed/ notifications
+- Friend Requests
+
 ### Deadlines:
 -
 -
 -
 ### Interactions:
--
--
--
+- TBA
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
--
+- Forums for a book
 -
 -
 ### Deadlines:

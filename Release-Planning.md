@@ -347,34 +347,28 @@ Story point value: 5
 ### Deadlines:
 -
 ### Interactions:
-- 
-- 
+TBA
 
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
 - Home Feed/ notifications
 - Friend Requests
+- Posting on forums
 
 ### Deadlines:
--
--
--
+
 ### Interactions:
 - TBA
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
 - Forums for a book
--
--
+
 ### Deadlines:
--
--
--
+-Create forum page for a book
+
 ### Interactions:
--
--
--
+TBA
 
 # User Stories Completed for Project Part 5:
 

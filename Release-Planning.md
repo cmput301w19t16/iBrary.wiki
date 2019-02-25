@@ -50,10 +50,10 @@
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
-- Create an activity to allow new users to sign up
-- Create an activity to allow users to login
-- Create a user profile page
-- Create an activity to view notifications
+- Create an activity to allow new users to sign up (See [Sign Up/Login](https://github.com/cmput301w19t16/iBrary/milestone/4))
+- Create an activity to allow users to login (See [Sign Up/Login](https://github.com/cmput301w19t16/iBrary/milestone/4))
+- Create a user profile page (See [View/Edit User Profile](https://github.com/cmput301w19t16/iBrary/milestone/8))
+- Create an activity to view notifications (See [Notification Activity](https://github.com/cmput301w19t16/iBrary/milestone/7))
 
 ### Deadlines:
 - Sign up/ Login - Sunday, March 3rd
@@ -66,10 +66,11 @@
 -
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
-- create book list view 
-- create book profile page
-- Create activity to add, remove, and edit books
-- implement scanner function to get book data. 
+- create book list view (See [Add and Remove Books](https://github.com/cmput301w19t16/iBrary/milestone/5))
+- create book profile page (See [Add and Remove Books](https://github.com/cmput301w19t16/iBrary/milestone/5))
+- Create activity to add, remove, and edit books (See [Add and Remove Books](https://github.com/cmput301w19t16/iBrary/milestone/5))
+- implement scanner function to get book data. (See [Add and Remove Books](https://github.com/cmput301w19t16/iBrary/milestone/5))
+- implement scanning function to check in / check out books (See [Check in/Check out](https://github.com/cmput301w19t16/iBrary/milestone/3))
 
 ### Deadlines:
 - Book profile page Friday March 1

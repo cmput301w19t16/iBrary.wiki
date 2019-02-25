@@ -50,35 +50,36 @@
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
--Create an activity to allow new users to sign up
--Create an activity to allow users to login
--Create a user profile page
--Create an activity to view notifications
+- Create an activity to allow new users to sign up
+- Create an activity to allow users to login
+- Create a user profile page
+- Create an activity to view notifications
 
 ### Deadlines:
--Sign up/ Login - Sunday, March 3rd
--Profile Page -Sunday March 3rd
--View Notifications Sunday March 10th
+- Sign up/ Login - Sunday, March 3rd
+- Profile Page -Sunday March 3rd
+- View Notifications Sunday March 10th
 
 ### Interactions:
--Work with LIBRARY on requesting/accepting owned books
--Work with DATABASE on 
+- Work with LIBRARY on requesting/accepting owned books
+- Work with DATABASE on signing up users and saving user information. 
 -
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
--create book list view 
--create book profile page
--Create activity to add, remove, and edit books
--implement scanner function to get book data. 
+- create book list view 
+- create book profile page
+- Create activity to add, remove, and edit books
+- implement scanner function to get book data. 
 
 ### Deadlines:
--Book profile page -Friday March 1
--Edit book Profile-Sunday March 3rd
--Scanner Functionality-Sunday March 10th
+- Book profile page Friday March 1
+- Edit book Profile Sunday March 3rd
+- Scanner Functionality Sunday March 10th
 ### Interactions:
--
--
--
+- Work with USER on request/ accepting personal books
+- Collaborate with DATABASE and USER adding personal books to the database
+- Work with DATABASE on viewing a list of books that matches search terms 
+
 
 # Major User Stories Done for Project Part 4:
 

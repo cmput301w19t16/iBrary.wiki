@@ -63,7 +63,7 @@ Priority = 2
 Story points: 10
 
 **Description** 
-When this is implemented we will be able to create user objects. The user will allow us to a medium to access books, personal libraries, borrow requests, etc for testing.
+When this is implemented we will be able to create user objects. The user will allow access to books, personal libraries, borrow requests, etc for testing.
 
 **US 01.04.01**     
 Story point value: 1     

@@ -1,6 +1,6 @@
 # Index:
 <a href=""></a>
-<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#division-of-labor-pair-programming"> Division of Labor: Project Part 4</a>
+<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#division-of-labor-project-part-4"> Division of Labor: Project Part 4</a>
 
 <a href=""></a>
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-01-make-users-and-books">     Version 0.1: Make Users and books</a>
@@ -16,8 +16,10 @@
 
 <a href=""></a>
      <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-10-borrow-books">Version 1.0: borrow books</a>
+
 <a href=""></a>
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#division-of-labor-project-part-5"> Division of Labor: Project Part 5</a>
+
 <a href=""></a>
      <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning/_edit#version-11-share-photos">Version 1.1: share photos</a>
 

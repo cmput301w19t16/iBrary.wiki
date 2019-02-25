@@ -349,7 +349,7 @@ Story point value: 5
 - User Search
 
 ### Deadlines:
-- March 11th Forum class created, photos stored in database
+- March 11th Photos stored in database, new Forums created for masterbook in database 
 - March 21st Implement user search
 - March 28th Final Code Review
 

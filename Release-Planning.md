@@ -39,14 +39,17 @@
 - Create a Searchable database of books by ISBN, including a minimum of Author and Title. (See [Searching for Books](https://github.com/cmput301w19t16/iBrary/milestone/1))
 - Create a Searchable Database of Users containing usernames and list of book instances owned by those users. (See [Sign Up/ Login](https://github.com/cmput301w19t16/iBrary/milestone/4))
 - Create a Search Interface to be implemented by multiple classes within the app.  (See [Searching for Books](https://github.com/cmput301w19t16/iBrary/milestone/1))
+-Integrate geo location software 
 ### Deadlines:
 - Book Database: Friday March 1st
 - User Database: Sunday March 3rd
 - Search Interface: Wednesday March 6th
+- Geo location: Sunday March 10th
 
 ### Interactions:
 - Collaborate with LIBRARY on adding, reviewing and retrieving book data 
 - Collaborate with USER class during Login/Sign-up operations.
+-Collaborate with BOOK and USER implementing geo location data.
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
@@ -341,7 +344,7 @@ Story point value: 5
 *Note: as tasks and milestones are accomplished, these subdivisions may evolve.
 ## Subdivision DATABASE: Delaney/Skye
 ### Responsibilities:
-- Photos/ Geolocation
+- Photos added to storage
 - User Search
 
 ### Deadlines:
@@ -352,8 +355,9 @@ TBA
 
 ## Subdivision USER: Revan/Alex
 ### Responsibilities: 
+- User profile photo
 - Home Feed/ notifications
-- Friend Requests
+- Friend Requests/ Friend Lists 
 - Posting on forums
 
 ### Deadlines:
@@ -363,9 +367,10 @@ TBA
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
 - Forums for a book
+- photo for a book
 
 ### Deadlines:
--Create forum page for a book
+- Create forum page for a book
 
 ### Interactions:
 TBA

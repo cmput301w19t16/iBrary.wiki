@@ -33,9 +33,13 @@
 *Note: as tasks and milestones are accomplished, these subdivisions may evolve.
 ## Subdivision DATABASE: Delaney/Skye
 Responsibilities:
+Deadlines:
+Interactions:
 
 ## Subdivision USER: Revan/Alex
 Responsibilities: 
+Deadlines:
+Interactions:
 
 ## Subdivision LIBRARY: Daniela/Nick
 Responsibilities: 

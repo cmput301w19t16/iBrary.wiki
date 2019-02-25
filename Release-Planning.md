@@ -32,17 +32,44 @@
 # Division of Labor: Pair Programming
 *Note: as tasks and milestones are accomplished, these subdivisions may evolve.
 ## Subdivision DATABASE: Delaney/Skye
-Responsibilities:
-Deadlines:
-Interactions:
+###Responsibilities:
+- Create a Searchable database of books by ISBN, including a minimum of Author and Title. (See Milestone)
+- Create a Searchable Database of Users containing usernames and list of book instances owned by those users. (See [Sign Up/ Login](https://github.com/cmput301w19t16/iBrary/milestone/4))
+- Create a Search Interface to be implemented by multiple classes within the app.  (See [Searching for Books](https://github.com/cmput301w19t16/iBrary/milestone/1))
+###Deadlines:
+-Book Database: Friday March 1st
+-User Database: Sunday March 3rd
+-Search Interface: Wednesday March 6th
+###Interactions:
+-Collaborate with LIBRARY on adding, reviewing and retrieving book data 
+-Collaborate with USER class during Login/Sign-up operations.
 
 ## Subdivision USER: Revan/Alex
-Responsibilities: 
-Deadlines:
-Interactions:
-
+###Responsibilities: 
+-
+-
+-
+###Deadlines:
+-
+-
+-
+###Interactions:
+-
+-
+-
 ## Subdivision LIBRARY: Daniela/Nick
-Responsibilities: 
+###Responsibilities: 
+-
+-
+-
+###Deadlines:
+-
+-
+-
+###Interactions:
+-
+-
+-
 
 # Major User Stories Done for Project Part 4:
 

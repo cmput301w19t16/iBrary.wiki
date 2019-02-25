@@ -340,6 +340,7 @@ Story point value: 5
      Test-cases: getTitle(), getISBN(), getAuthor(), getOwner(), getBorrowedBooks(), getBooksByStatus()
      Back-end: A user object should keep track of all books they are borrowing or which have been accepted. They can toggle which ones they see in this list by pushing a button.
      Front-end: On a user's profile, the owner of the profile can press a button which takes them to the view borrowed books activity. This activity has a list of books which are accepted and borrowed by the user. They can filter out accepted or borrowed with a button.
+
 # Division of Labor: Project Part 5
 *Note: as tasks and milestones are accomplished, these subdivisions may evolve.
 ## Subdivision DATABASE: Delaney/Skye
@@ -348,9 +349,14 @@ Story point value: 5
 - User Search
 
 ### Deadlines:
--
+- March 11th Forum class created, photos stored in database
+- March 21st Implement user search
+- March 28th Final Code Review
+
 ### Interactions:
-TBA
+- Collaborate with LIBRARY on adding individual photos to books
+- Collaborate with USER on searching for and adding friends
+- Collaborate with USER and LIBRARY Creating class Forum
 
 
 ## Subdivision USER: Revan/Alex
@@ -361,19 +367,26 @@ TBA
 - Posting on forums
 
 ### Deadlines:
+- March 11th Photo added to profile, view friend list and add friend activities
+- March 21st Create forum and post to forum Activities
+- March 28th Final Code Review
 
 ### Interactions:
-- TBA
+- Collaborate with 
+
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
 - Forums for a book
 - photo for a book
 
 ### Deadlines:
-- Create forum page for a book
+- March 11st 
+- March 21st
+- March 28th Final code Review
 
 ### Interactions:
-TBA
+- Collaborate with DATABASE to store user photos
+- Collaborate with USER and DATABASE to create new Forum for a particular ISBN 
 
 # User Stories Completed for Project Part 5:
 

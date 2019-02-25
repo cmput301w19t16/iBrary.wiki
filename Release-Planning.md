@@ -1,6 +1,7 @@
 # Index:
 <a href=""></a>
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#division-of-labor-pair-programming"> Division of Labor: Pair Programming</a>
+
 <a href=""></a>
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-01-make-users-and-books">     Version 0.1: Make Users and books</a>
 

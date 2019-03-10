@@ -165,7 +165,7 @@ Story Points: 45
 
 **Description**
 Once this is implemented, users will be able to scan books to get their ISBN. We can use this in later stages to scan books for borrowing or adding its ISBN to the library.
-*note that this section will probably be a lot easier once we implement the scanning functionality once. After we know how to scan something, the rest of the story point values become closer to a 3 or 5*
+*note that this section will probably be a lot easier once we implement the scanning functionality once. After we know how to scan something, the rest of the story point values become closer to a 3 or 5. UPDATE: Scanning activity implemented, but does not retreive info using this. 
 
 **US 01.02.01**     
 Story point value: 13
@@ -226,42 +226,6 @@ Story point value: 1
      Back-end: a user should be able to remove a book from their books.
      Front-end: a button on a book's instance information activity which removes the book from the user's library.
 
-## Version 0.4: Use geolocation and implement search
-
-### Geolocation:
-priority = 3
-Story Points: 26
-
-**Description**
-This lets us make borrowing and searching proximity based so that you don’t end up getting borrow requests from halfway across the world.
-
-**US 09.01.01** 
-Story point value: 13
-
-     Test-cases: setLocation(), getLocation()
-     Back-end: need to implement google maps libraries, and keep track of locations in the book exchange object.
-     Front-end: need a button on the book exchange activity which takes the book owner to a google maps activity so that they can choose a location to meet.
-
-**US 09.02.01** 
-Story point value: 13
-
-     Test-cases: findLocation()
-     Back-end: need to implement google maps libraries so that we can punch in a location and have google maps drop a pin on that location.
-     Front-end: the borrower should see a google maps widget with the exchange location pinned in the book exchange activity.
-
-### Search functionality: 
-Priority = 4 
-Story Points: 16
-
-**Description** 
-When this is implemented, users will be able to search for books and other users so that they can begin sharing books. We will have to integrate this functionality by adjusting user and book objects.
-
-**US 02.03.01** 
-Story point value: 3
-
-     Test-cases: findUserById(), getUserName(), getUserContactInformation()
-     Back-end: need to be able to search for a username and find that user, and then go to their profile page.
-     Front-end: search bar should take user input and return a matched user in a recyclerview. The searcher should be able to tap on the user to go to the displayUser activity.
 
 **US 03.01.01** 
 Story point value: 8
@@ -341,7 +305,7 @@ Story point value: 5
      Back-end: A user object should keep track of all books they are borrowing or which have been accepted. They can toggle which ones they see in this list by pushing a button.
      Front-end: On a user's profile, the owner of the profile can press a button which takes them to the view borrowed books activity. This activity has a list of books which are accepted and borrowed by the user. They can filter out accepted or borrowed with a button.
 
-# Division of Labor: Project Part 5
+# Division of Labor: UPDATED Project Part 5
 *Note: as tasks and milestones are accomplished, these subdivisions may evolve.
 ## Subdivision DATABASE: Delaney/Skye
 ### Responsibilities:
@@ -377,7 +341,6 @@ Story point value: 5
 ## Subdivision LIBRARY: Daniela/Nick
 ### Responsibilities: 
 - Forums for a book
-- photo for a book
 
 ### Deadlines:
 - March 11st 
@@ -390,6 +353,43 @@ Story point value: 5
 
 # User Stories Completed for Project Part 5:
 
+## Use geolocation and implement search
+
+### Geolocation:
+priority = 3
+Story Points: 26
+
+**Description**
+This lets us make borrowing and searching proximity based so that you don’t end up getting borrow requests from halfway across the world.
+
+**US 09.01.01** 
+Story point value: 13
+
+     Test-cases: setLocation(), getLocation()
+     Back-end: need to implement google maps libraries, and keep track of locations in the book exchange object.
+     Front-end: need a button on the book exchange activity which takes the book owner to a google maps activity so that they can choose a location to meet.
+
+**US 09.02.01** 
+Story point value: 13
+
+     Test-cases: findLocation()
+     Back-end: need to implement google maps libraries so that we can punch in a location and have google maps drop a pin on that location.
+     Front-end: the borrower should see a google maps widget with the exchange location pinned in the book exchange activity.
+
+### Search functionality: 
+Priority = 4 
+Story Points: 16
+
+**Description** 
+When this is implemented, users will be able to search for books and other users so that they can begin sharing books. We will have to integrate this functionality by adjusting user and book objects. 
+
+**US 02.03.01** 
+Story point value: 3
+
+     Test-cases: findUserById(), getUserName(), getUserContactInformation()
+     Back-end: need to be able to search for a username and find that user, and then go to their profile page.
+     Front-end: search bar should take user input and return a matched user in a recyclerview. The searcher should be able to tap on the user to go to the displayUser activity.
+
 ## Version 1.1: Share photos
 
 ### Photo sharing: 
@@ -397,7 +397,7 @@ Priority = 1
 Story Points: 19
 
 **Description** 
-When this is implemented, the user will be able to upload and download photos using our application. This will build upon the book objects as they will be now be associated with an image.
+When this is implemented, the user will be able to upload and download photos using our application. This will build upon the book objects as they will be now be associated with an image. UPDATE: Photos can be taken in app. What remains is uploading photos to Database. 
 
 **US 08.01.01** 
 Story point value: 8

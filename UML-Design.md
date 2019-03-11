@@ -1,5 +1,5 @@
 Project Part 4 UML Diagram
-![Imgur](https://imgur.com/kg28M8S.png)
+![Imgur](https://imgur.com/M9iagKR.png)
 
 The UML Diagram has boxes representing the folders we had to organize our app. 
 To view with more detail, right click the image and select `Open Image in New Tab`.

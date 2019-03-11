@@ -11,14 +11,15 @@
 <a href=""></a>
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-03-add-books-to-a-users-library">Version 0.3: add books to a user's library</a>
 
-<a href=""></a>
-<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-04-use-geolocation-and-implement-search">Version 0.4: user geolocation and implement search</a>
 
 <a href=""></a>
      <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-10-borrow-books">Version 1.0: borrow books</a>
 
 <a href=""></a>
 <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#division-of-labor-project-part-5"> Division of Labor: Project Part 5</a>
+
+<a href=""></a>
+<a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning#version-04-use-geolocation-and-implement-search">Version 0.4: user geolocation and implement search</a>
 
 <a href=""></a>
      <a href="https://github.com/cmput301w19t16/iBrary/wiki/Release-Planning/_edit#version-11-share-photos">Version 1.1: share photos</a>

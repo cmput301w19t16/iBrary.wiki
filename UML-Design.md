@@ -1,4 +1,5 @@
 Project Part 4 UML Diagram
+
 ![Imgur](https://imgur.com/kg28M8S)
 
 To view with more detail, right click the image and select `Open Image in New Tab`.
@@ -8,4 +9,3 @@ Project Part 3 UML Diagram
 ![Imgur](https://i.imgur.com/LKhJtaF.png)
 
 To view with more detail, right click the image and select `Open Image in New Tab`.
-

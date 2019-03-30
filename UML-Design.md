@@ -6,7 +6,7 @@ Project Part 4 UML Diagram
 
 The UML Diagram shows boxes representing the folders used to organized our app.
 The folders represent how we implemented MVC: Database, Business Logic, and Activities (UI).
-To view with more detail, follow this link: https://imgur.com/a/Bsbn0mw or look at the full resolution diagram in the iBrary/UML folder.
+To view with more detail, follow this link: https://imgur.com/a/Bsbn0mw or download the full resolution diagram in the iBrary/UML folder (https://github.com/cmput301w19t16/iBrary/blob/adding_UML/UML/iBrary_Part4_UML.png).
 
 
 Project Part 3 UML Diagram

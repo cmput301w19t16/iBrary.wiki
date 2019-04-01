@@ -344,8 +344,8 @@ Story point value: 5
 - Forums for a book
 
 ### Deadlines:
-- March 11st 
-- March 21st
+- March 11st Create individual forum for each master book
+- March 21st Create posts and enable users to create multiple different threads of posts
 - March 28th Final code Review
 
 ### Interactions:

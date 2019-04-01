@@ -145,7 +145,7 @@ Story Point Value: 3
 ### Location
 
 US 09.01.01
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
+As an owner, I want to specify a geo location on a map of where to deliver a book when I accept a request on the book.
 Story Point Value: 13
 
 US 09.02.01

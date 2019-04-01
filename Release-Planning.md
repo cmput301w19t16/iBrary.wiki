@@ -363,7 +363,7 @@ Story Points: 26
 **Description**
 This lets us make borrowing and searching proximity based so that you don’t end up getting borrow requests from halfway across the world.
 
-**US 09.01.01** 
+**US 09.01.01 ** 
 Story point value: 13
 
      Test-cases: setLocation(), getLocation()
@@ -445,21 +445,21 @@ Story point value: 21
      Front-end: the user should be able to scroll through the forum posts and view what others have said
 
 
-## Version 2.0: Friends
+## Version 2.0: Followers
 
-### Friend functionality: 
+### Follower functionality: 
 Priority = 2 
 Story Points: 34
 
 **Description** 
-When this is implemented, users will be able to add and remove friends, view a list of friends, and see the activity of their friends. This builds upon the functionality of users, as now we will have users will be interlinked.
+When this is implemented, users will be able to follow and unfollow users, view a list of people the user follows and people who follow the user, and see the activity of the people the user follows. This builds upon the functionality of users, as now we will have users will be interlinked.
 
 **US 10.03.01** 
 Story point value: 8
 
-     Test cases: addFriend(), getFriendType(), setFriendType()
-     Back-end: the recipient of the friend request should get a notification that the user has sent a friend request
-     Front-end: the add friend button should be replaced with cancel request button 
+     Test cases: followUser(), unfollowUser(), setFollowerType()
+     Back-end: People the user followed will appear in the list of "User's I'm following" and people that follow the user will appear in the list "My Followers"
+     Front-end: the "follow" button will become an "unfollow" button
 
 
 **US 10.04.01** 
@@ -473,12 +473,12 @@ Story point value: 13
 **US 10.05.01** 
 Story point value: 8
 
-     Test cases: getFriend(), getUserName(), getEmail(), getPhoneNumber(), getLocation(), getFavBook()
-     Back-end: searches through friends arraylist and displays information
-     Front-end: clicking on a friend’s profile takes the user to an activity that displays their friend’s information 
+     Test cases: getFollower(), getUserName(), getEmail(), getPhoneNumber(), getLocation(), getFavBook()
+     Back-end: searches through the followers arraylist and displays information
+     Front-end: clicking on a follower's profile takes the user to an activity that displays the follower's information 
 
 
-**US 10.06.01** 
+**US 10.06.01 - No Longer required** 
 Story point value: 5
 
      Test cases: getSenderUserName(), getRequestType()

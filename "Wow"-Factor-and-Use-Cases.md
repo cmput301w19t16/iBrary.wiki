@@ -80,7 +80,7 @@
 | Qualities            |List of users loads at a speed independent of size. |
 | Story Point Value    |    8   |
 
-### US 10.06.01 - Irrelevant 
+### US 10.06.01 - Updated to followers, so irrelevent
 | Aspect               | Value |
 |----------------------|-------|
 | Use Case Description |As a user, I would like to be able to choose to accept or deny a friend request, so that I can control who is my friend.|

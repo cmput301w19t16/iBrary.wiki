@@ -36,49 +36,49 @@
 
 | Aspect               | Value |
 |----------------------|-------|
-| Use Case Description |As a user, I want to add other users as friends, so that I can follow what they read and discuss.|
-| Name                 |Add friends|
+| Use Case Description |As a user, I want to add other users as followers, so that I can follow what they read and discuss.|
+| Name                 |Add followers|
 | Participating Actors |Sender, recipient|
-| Goal                 |Add other users as friends on the app.|
-| Triggers             |Sender clicks “add friend” button|
-| Pre-condition        |Sender is on recipient’s user page and isn’t friends with them|
-| Post-condition       |Recipient is notified of sender’s desire to be friends.|
-| Basic Flow           |1. Sender clicks the “add friend” button<br>2. A friend request is sent to the recipient<br>3. The add friend button becomes “cancel request” button while the request is pending|
-| Alternative Flows    |1. Sender requests friendship from someone they don’t want to befriend<br>2. “Add friend” button becomes “cancel request”<br>3. Sender clicks “cancel request” and the request is cancelled.|
-| Exceptions           |Sender tries to send a request to someone who already sent them a request<br>The request is automatically accepted.|
-| Qualities            |A notification of a friend request is sent to the recipient in under 5 seconds.|
+| Goal                 |Add other users as followers on the app.|
+| Triggers             |Sender clicks “follow” button|
+| Pre-condition        |Sender is on recipient’s user page and doesn't follow them|
+| Post-condition       |Sender will be notified of all posts made to forums by the recipient|
+| Basic Flow           |1. Sender clicks the “follow” button<br>2. The sender follows the recipeint<br>3. The recipient (user that was followed) will appear in the list of users the sender follows|
+| Alternative Flows    |1. Sender follows someone they do not wish to follow anymore<br>2. “Follow” button becomes “Unfollow”<br>3. Sender clicks “Unfollow” and the sender will no longer get notifications about the recepient.|
+| Exceptions           |Doesn't Load, not on Wifi/ Cellualar|
+| Qualities            |The sender should appear on the recipients page of "My followers"|
 | Story Point Value    |8|
 
 ### US 10.04.01
 | Aspect               | Value |
 |----------------------|-------|
-| Use Case Description |As a user, I want to see the reviews my friends have recently wrote on books they’ve read, so that I can see what my friends think of books. |
+| Use Case Description |As a user, I want to see the reviews that user I follow have recently wrote on books they’ve read, so that I can see what people I follow think of books. |
 | Name                 |View Feed|
-| Participating Actors |User, user’s friends|
-| Goal                 | See what their friends thought of their books |
+| Participating Actors |User, people the user follows|
+| Goal                 | See what the follower thought of their books |
 | Triggers             |User clicks “main feed” button |
 | Pre-condition        |User isn’t already on main feed |
 | Post-condition       |User is on main feed|
-| Basic Flow           |1. User’s friends post book ratings<br>2. User clicks on main feed button<br>3. User reads the ratings of their friends|
+| Basic Flow           |1. People the user follows post book ratings<br>2. User clicks on main feed button<br>3. User reads the ratings of the followers|
 | Alternative Flows    | 1. No new ratings are available<br>2. Feed loads old ratings |
-| Exceptions           |User has no friends. Show them how to use forum to find friends|
+| Exceptions           |User is not following anyone. Show them how to begin following members|
 | Qualities            |Feed should load old posts in under a second, and new posts in under 5 seconds.|
 | Story Point Value    |   13 |
 
 ### US 10.05.01
 | Aspect               | Value |
 |----------------------|-------|
-| Use Case Description |As a user, I want to easily go to any of my friends’ profiles.|
+| Use Case Description |As a user, I want to easily go to any of followers’ profiles.|
 | Name                 |View Friends|
 | Participating Actors |User|
 | Goal                 |View a friend |
 | Triggers             |User clicks “my friends” button on their profile|
 | Pre-condition        |User has friends|
 | Post-condition       |User is on their friend’s profile page|
-| Basic Flow           |1. User clicks “my friends” button<br>2. Friends list appears<br>3. User selects a friend<br>4. That friend’s profile shows up|
-| Alternative Flows    |1. User has no friends<br>2. User is told how to use forums to make new friends<br>3. User stays on their profile page|
-| Exceptions           |User selects someone who has blocked them, which displays an error message.|
-| Qualities            |Friends list loads at a speed independent of size. |
+| Basic Flow           |1. User clicks “my followers” or "Users I'm Following" button<br>2. List of user's followers or people the user follows appears<br>3. User selects a follower<br>4. That user's profile shows up|
+| Alternative Flows    |1. User has no followers or people following them<br>2. User can navigate to view all users page to view some users and their profiles|
+| Exceptions           |There are no registered users aside from yourself|
+| Qualities            |List of users loads at a speed independent of size. |
 | Story Point Value    |    8   |
 
 ### US 10.06.01

@@ -8,9 +8,9 @@
 | Triggers             |       User clicks “new post” button|
 | Pre-condition        |   User is on a book’s forum    |
 | Post-condition       |   User makes a post    |
-| Basic Flow           |    1. User clicks the “make post” button<br>2. User enters a post title, text, and multimedia<br>3. User clicks send post<br>4. Post is shared to the forum |
+| Basic Flow           |    1. User clicks the “make post” button<br>2. User enters a post title and text<br>3. User clicks send post<br>4. Post is shared to the forum |
 | Alternative Flows    |    1. User clicks button but has nothing to post<br>2. User goes back to forum   |
-| Exceptions           |    Display error message if user is banned from the forum discussion   |
+| Exceptions           |    A main post has already been created, the user will be creating a reply which does not have a title   |
 | Qualities            |    Post should be uploaded within 5 seconds of sending post.   |
 | Story Point Value    |   13    |
 
@@ -69,15 +69,14 @@
 | Aspect               | Value |
 |----------------------|-------|
 | Use Case Description |As a user, I want to easily go to any of followers’ profiles.|
-| Name                 |View Friends|
+| Name                 |View Follower|
 | Participating Actors |User|
-| Goal                 |View a friend |
-| Triggers             |User clicks “my friends” button on their profile|
-| Pre-condition        |User has friends|
-| Post-condition       |User is on their friend’s profile page|
+| Goal                 |View a follower|
+| Triggers             |User clicks “my followers” or "user's I'm Following" button on their profile|
+| Pre-condition        |User has followed or is followed by other people|
+| Post-condition       |User is on the selected follower's profile page|
 | Basic Flow           |1. User clicks “my followers” or "Users I'm Following" button<br>2. List of user's followers or people the user follows appears<br>3. User selects a follower<br>4. That user's profile shows up|
-| Alternative Flows    |1. User has no followers or people following them<br>2. User can navigate to view all users page to view some users and their profiles|
-| Exceptions           |There are no registered users aside from yourself|
+| Alternative Flows    |1. User has no followers or people following the user|
 | Qualities            |List of users loads at a speed independent of size. |
 | Story Point Value    |    8   |
 

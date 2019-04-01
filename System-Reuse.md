@@ -9,3 +9,6 @@ https://stackoverflow.com/a/5991757
 
 RecyclerView adapter Tutorial:
 https://www.youtube.com/watch?v=Vyqz_-sJGF
+
+Come code for setting location adapted from:
+https://stackoverflow.com/a/28389578
